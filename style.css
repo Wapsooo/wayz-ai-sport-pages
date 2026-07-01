@@ -1,0 +1,22 @@
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #111;
+}
+h1, h2 { color: #0f172a; }
+nav a { margin-right: 16px; }
+.card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 18px;
+  border-radius: 12px;
+}
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #475569;
+}
